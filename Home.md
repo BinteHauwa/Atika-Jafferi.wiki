@@ -8,4 +8,4 @@ Bug List
 
 4.Syndicate option should not be there.
 
-5.New time table and Current time table both terms are conflicting. 
+5.New time table and Current time table both terms are conflicting so create confusion. 
